@@ -1,6 +1,6 @@
 # Convert
 
-[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/projeto-convert-frontend/)
+[English](./README.md) · **Português** · [Demonstração](https://paulfms.github.io/convert-frontend/)
 
 ## Sobre
 
@@ -21,7 +21,7 @@ Converta um valor em dólar, euro ou libra para reais. O resultado exibe a cota�
 | [`scripts.js`](./scripts.js) | Lê a moeda selecionada, filtra o campo de valor e multiplica por uma cotação fixa definida no arquivo. |
 | [`index.html`](./index.html) | Define o formulário de moedas e o espaço que o JavaScript atualiza com o resultado. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-convert-frontend/blob/8db0a1c7f6e07994d78d353827a46262f19c7b2f/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/convert-frontend/blob/8db0a1c7f6e07994d78d353827a46262f19c7b2f/README.md)
 
 ## Como testar localmente
 

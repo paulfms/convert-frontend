@@ -1,6 +1,6 @@
 # Convert
 
-**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/projeto-convert-frontend/)
+**English** · [Português](./README.pt-BR.md) · [Live demo](https://paulfms.github.io/convert-frontend/)
 
 ## About
 
@@ -21,7 +21,7 @@ Convert an amount in dollars, euros, or pounds to Brazilian reais. The result sh
 | [`scripts.js`](./scripts.js) | Reads the currency selection, filters the amount field, and multiplies by a fixed rate defined in the file. |
 | [`index.html`](./index.html) | Defines the currency form and the result area updated by JavaScript. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-convert-frontend/blob/8db0a1c7f6e07994d78d353827a46262f19c7b2f/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/convert-frontend/blob/8db0a1c7f6e07994d78d353827a46262f19c7b2f/README.md)
 
 ## How to test locally
 
